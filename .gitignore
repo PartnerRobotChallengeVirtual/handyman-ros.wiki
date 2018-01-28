@@ -2,5 +2,5 @@
 .settings/
 .cproject
 .project
-
+*.md.html
 
