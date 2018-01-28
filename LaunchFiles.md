@@ -6,6 +6,11 @@ In the sample program the HSR grasps the space on the right regardless of the ta
 Therefore, the attempt on that task immediately ends if the robot enters the wrong room.  
 The task fails of course because the robot cannot grasp the object correctly.
 
+
+```
+$ roslaunch handyman sample.launch
+```
+
 ### ROS Node List
 
 The launch file include following ROS nodes.
@@ -14,12 +19,16 @@ The launch file include following ROS nodes.
 - sigverse_ros_bridge
 - handyman_sample
 
-You can change some topic names and port numbers by modifying the launch file.
+You can change topic names and port numbers by modifying the launch file.
 
 	
 ## teleop_key.launch
 
-Participants can control and move the robots with a keyboard by starting this tool instead of the robot controller.
+Participants can control and move the robot with a keyboard by starting this tool instead of the robot controller.
+
+```
+$ roslaunch handyman teleop_key.launch
+```
 
 ### ROS Node List
 
@@ -29,7 +38,7 @@ The launch file include following ROS nodes.
 - sigverse_ros_bridge
 - teleop_key_handyman
 
-You can change some topic names and port numbers by modifying the launch file.
+You can change topic names and port numbers by modifying the launch file.
 
 ### How to Operate
 
@@ -56,6 +65,10 @@ The operational controls for this program are as follows:
 ## teleop_key_with_rviz.launch
 
 Start teleop_key_with_rviz.launch to boot other programs such as rviz simultaneously.
+
+```
+$ roslaunch handyman teleop_key_with_rviz.launch
+```
 
 ### ROS Node List
 
