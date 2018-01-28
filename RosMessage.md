@@ -14,6 +14,14 @@ string message
 string detail
 ```
 
+|No | Topic Name                         | Direction  | Message Type             | Description |
+|:-:| ---------------------------------- |:----------:| ------------------------ | ------------|
+| 1 | /handyman/message/<br>to_robot     | SIGVerse-> | handyman/<br>HandymanMsg | Event message from Robot to Avatar |
+| 2 | /handyman/message/<br>to_moderator | ROS->      | handyman/<br>HandymanMsg | Event message from Avatar to Robot |
+
+**Note:** SIGVerse->: SIGVerse to User's ROS Node, ROS->: User's ROS Node to SIGVerse
+
+For details of event messages please see the following table. 
 
 |No | Event                | Direction   | message         | detail|
 |:-:| ------------------- |:------:| --------------- | -------|
@@ -31,3 +39,4 @@ string detail
 | 12 | Time is up | Avatar-> | Task_failed | Time_is_up | 
 | 13 | Click GiveUp button | Avatar-> | Task_failed | Give_up | 
 
+**Note:** Avatar->: Human avatar to Robot, Robot->: Robot to Human avatar
