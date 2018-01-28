@@ -16,8 +16,8 @@ string detail
 
 |No | Topic Name                         | Direction  | Message Type             | Description |
 |:-:| ---------------------------------- |:----------:| ------------------------ | ------------|
-| 1 | /handyman/message/<br>to_robot     | SIGVerse-> | handyman/<br>HandymanMsg | Event message from Robot to Avatar |
-| 2 | /handyman/message/<br>to_moderator | ROS->      | handyman/<br>HandymanMsg | Event message from Avatar to Robot |
+| 1 | /handyman/message/to_robot     | SIGVerse-> | handyman/<br>HandymanMsg | Event message from Robot to Avatar |
+| 2 | /handyman/message/to_moderator | ROS->      | handyman/<br>HandymanMsg | Event message from Avatar to Robot |
 
 **Note:** SIGVerse->: SIGVerse to User's ROS Node, ROS->: User's ROS Node to SIGVerse
 
