@@ -19,7 +19,7 @@ The launch file include following ROS nodes.
 - sigverse_ros_bridge
 - handyman_sample
 
-You can change topic names and port numbers by modifying the launch file.
+You can change port numbers by modifying the launch file.
 
 	
 ## teleop_key.launch
@@ -38,7 +38,7 @@ The launch file include following ROS nodes.
 - sigverse_ros_bridge
 - teleop_key_handyman
 
-You can change topic names and port numbers by modifying the launch file.
+You can change port numbers by modifying the launch file.
 
 ### How to Operate
 
@@ -79,5 +79,5 @@ The launch file include following ROS nodes.
 - teleop_key_handyman
 - rviz
 
-You can change topic names and port numbers by modifying the launch file.
+You can change port numbers by modifying the launch file.
 
