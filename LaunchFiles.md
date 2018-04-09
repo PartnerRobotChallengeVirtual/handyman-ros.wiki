@@ -46,19 +46,21 @@ The operational controls for this program are as follows:
 
 <table>
 <tr><th></th>                  <th> Key </th><th> Description </th></tr>
-<tr><td rowspan=2>Move</td>    <td> Arrow Keys </td><td> Move HSR </td></tr>
+<tr><td rowspan=3>Move</td>    <td> Arrow Keys </td><td> Move HSR </td></tr>
 <tr>                           <td> s </td><td> Stop HSR </td></tr>
-<tr><td rowspan=7>Move Arm</td><td> u </td><td> Move Arm Up </td></tr>
-<tr>                           <td> j </td><td> Move Arm </td></tr>
-<tr>                           <td> m </td><td> Stop Arm Down </td></tr>
-<tr>                           <td> b </td><td> Make Arm - Vertical </td></tr>
-<tr>                           <td> c </td><td> Make Arm - Horizontal </td></tr>
-<tr>                           <td> g </td><td> Make Arm - Low position </td></tr>
+<tr>                           <td> q/z </td><td> Increase/Decrease Moving Speed </td></tr>
+<tr><td rowspan=8>Move Arm</td><td> y </td><td> Move Arm Up </td></tr>
+<tr>                           <td> h </td><td> Stop Arm </td></tr>
+<tr>                           <td> n </td><td> Move Arm Down </td></tr>
+<tr>                           <td> a </td><td> Rotate Arm - Vertical </td></tr>
+<tr>                           <td> b </td><td> Rotate Arm - Upward </td></tr>
+<tr>                           <td> c </td><td> Rotate Arm - Horizontal </td></tr>
+<tr>                           <td> d </td><td> Rotate Arm - Downward </td></tr>
 <tr>                           <td> g </td><td> Grasp/Open hand </td></tr>
-<tr><td rowspan=3>Message</td> <td> 1 </td><td> Send Message "Room_reached" </td></tr>
+<tr><td rowspan=4>Message</td> <td> 0 </td><td> Send Message "I_am_ready" </td></tr>
+<tr>                           <td> 1 </td><td> Send Message "Room_reached" </td></tr>
 <tr>                           <td> 2 </td><td> Send Message "Object_grasped" </td></tr>
 <tr>                           <td> 3 </td><td> Send Message "Task_finished" </td></tr>
-<tr><td>Help</td>              <td> h </td><td> Show help </td></tr>
 </table>
 
 
