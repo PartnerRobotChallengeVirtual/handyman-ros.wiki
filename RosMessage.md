@@ -27,7 +27,7 @@ For details of event messages please see the following table.
 |:-:| ------------------- |:------:| --------------- | -------|
 | 1 | Send Are_you_ready? | Avatar ⇒ | Are_you_ready? | (blank) | 
 | 2 | Send I_am_ready | Robot ⇒ | I_am_ready | (blank) | 
-| 3 | Send the task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and come back here.) | 
+| 3 | Send the task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and bring it here.) | 
 | 4 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
 | 5 | Failed Room_reached | Avatar ⇒ | Task_failed | Room_reached | 
 | 6 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
