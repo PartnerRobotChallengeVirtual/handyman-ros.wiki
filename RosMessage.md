@@ -27,16 +27,17 @@ For details of event messages please see the following table.
 |:-:| ------------------- |:------:| --------------- | -------|
 | 1 | Send Are_you_ready? | Avatar ⇒ | Are_you_ready? | (blank) | 
 | 2 | Send I_am_ready | Robot ⇒ | I_am_ready | (blank) | 
-| 3 | Send the task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and bring it here.) | 
-| 4 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
-| 5 | Failed Room_reached | Avatar ⇒ | Task_failed | Room_reached | 
-| 6 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
-| 7 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
-| 8 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
-| 9 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
-| 10 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
-| 11 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
-| 12 | Time is up | Avatar ⇒ | Task_failed | Time_is_up | 
-| 13 | Click GiveUp button | Avatar ⇒ | Task_failed | Give_up | 
+| 3 | Send Environment info | Robot ⇒ | Environment | Environment name(e.g.: Environment_01) or (blank) | 
+| 4 | Send the task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and bring it here.) | 
+| 5 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
+| 6 | Failed Room_reached | Avatar ⇒ | Task_failed | Room_reached | 
+| 7 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
+| 8 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
+| 9 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
+| 10 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
+| 11 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
+| 12 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
+| 13 | Time is up | Avatar ⇒ | Task_failed | Time_is_up | 
+| 14 | Click GiveUp button | Avatar ⇒ | Task_failed | Give_up | 
 
 **Note:** Avatar ⇒: Human avatar to Robot, Robot ⇒: Robot to Human avatar
