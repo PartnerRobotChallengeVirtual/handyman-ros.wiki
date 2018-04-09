@@ -27,7 +27,7 @@ For details of event messages please see the following table.
 |:-:| ------------------- |:------:| --------------- | -------|
 | 1 | Send Are_you_ready? | Avatar ⇒ | Are_you_ready? | (blank) | 
 | 2 | Send I_am_ready | Robot ⇒ | I_am_ready | (blank) | 
-| 3 | Send Environment info | Robot ⇒ | Environment | Environment name(e.g.: Environment_01) or (blank) | 
+| 3 | Send Environment info | Robot ⇒ | Environment | Environment name(e.g.: Environment_01) <br> or <br> (blank) | 
 | 4 | Send the task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and bring it here.) | 
 | 5 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
 | 6 | Failed Room_reached | Avatar ⇒ | Task_failed | Room_reached | 
