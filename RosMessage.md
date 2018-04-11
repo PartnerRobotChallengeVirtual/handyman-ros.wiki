@@ -39,6 +39,5 @@ For details of event messages please see the following table.
 | 12 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
 | 13 | Time is up | Avatar ⇒ | Task_failed | Time_is_up | 
 | 14 | Send Give_up | Robot ⇒ | Give_up | (blank) | 
-| 15 | Click GiveUp button | Avatar ⇒ | Task_failed | Give_up | 
 
 **Note:** Avatar ⇒: Human avatar to Robot, Robot ⇒: Robot to Human avatar
