@@ -36,12 +36,13 @@ For details of event messages please see the following table.
 | 9 | Send a corrected task message | Avatar ⇒ | Corrected_instruction | task message(e.g.: Go to the XXXX, grasp the ZZZZ and bring it here.) | 
 | 10 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
 | 11 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
-| 12 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
-| 13 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
-| 14 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
-| 15 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
-| 16 | Send Give_up | Robot ⇒ | Give_up | (blank) | 
-| 17 | Give up | Avatar ⇒ | Task_failed  | Give_up | 
-| 18 | Time is up | Avatar ⇒ | Task_failed | Time_is_up | 
+| 12 | Failed Object_grasped because the robot sent the message though the target doesn't exist  | Avatar ⇒ | Task_failed | The target doesn't exist | 
+| 13 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
+| 14 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
+| 15 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
+| 16 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
+| 17 | Send Give_up | Robot ⇒ | Give_up | (blank) | 
+| 18 | Give up | Avatar ⇒ | Task_failed  | Give_up | 
+| 19 | Time is up | Avatar ⇒ | Task_failed | Time_is_up | 
 
 **Note:** Avatar ⇒: Human avatar to Robot, Robot ⇒: Robot to Human avatar
