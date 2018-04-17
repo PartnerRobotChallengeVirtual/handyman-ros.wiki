@@ -32,7 +32,7 @@ For details of event messages please see the following table.
 | 5 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
 | 6 | Failed Room_reached | Avatar ⇒ | Task_failed | Room_reached | 
 | 7 | Send Does_not_exist | Robot ⇒ | Does_not_exist | (blank) | 
-| 8 | Failed Does_not_exist | Avatar ⇒ | Task_failed | Does_not_exist | 
+| 8 | Failed Does_not_exist | Avatar ⇒ | Task_failed | The target exist | 
 | 9 | Send a corrected task message | Avatar ⇒ | Corrected_instruction | task message(e.g.: Go to the XXXX, grasp the ZZZZ and bring it here.) | 
 | 10 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
 | 11 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
