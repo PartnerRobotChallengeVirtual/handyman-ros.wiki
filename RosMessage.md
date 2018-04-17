@@ -36,7 +36,7 @@ For details of event messages please see the following table.
 | 9 | Send a corrected task message | Avatar ⇒ | Corrected_instruction | task message(e.g.: Go to the XXXX, grasp the ZZZZ and bring it here.) | 
 | 10 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
 | 11 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
-| 12 | Failed Object_grasped <br>because the robot sent <br>the message though <br>the target doesn't exist  | Avatar ⇒ | Task_failed | The target doesn't exist | 
+| 12 | Failed Object_grasped <br>(the robot sent the message <br>though the target <br>doesn't exist)  | Avatar ⇒ | Task_failed | The target doesn't exist | 
 | 13 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
 | 14 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
 | 15 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
