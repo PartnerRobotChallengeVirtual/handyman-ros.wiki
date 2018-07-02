@@ -26,7 +26,7 @@ For details of event messages please see the following table.
 |No | Event                | Direction   | message         | detail|
 |:-:| ------------------- |:------:| --------------- | -------|
 | 1 | Send Are_you_ready? | Avatar ⇒ | Are_you_ready? | (blank) | 
-| 2 | Send Environment info | Avatar ⇒ | Environment | Environment name <br> (e.g.: Environment_01) <br> or <br> (blank) | 
+| 2 | Send Environment info | Avatar ⇒ | Environment | Environment name <br> (e.g.: Environment_01) <br> or <br> "unknown" | 
 | 3 | Send I_am_ready | Robot ⇒ | I_am_ready | (blank) | 
 | 4 | Send a task message | Avatar ⇒ | Instruction | task message(e.g.: Go to the XXXX, grasp the YYYY and bring it here.) | 
 | 5 | Send Room_reached | Robot ⇒ | Room_reached | (blank) | 
